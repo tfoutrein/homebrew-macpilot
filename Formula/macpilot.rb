@@ -4,8 +4,8 @@
 class Macpilot < Formula
   desc "Drive and verify macOS apps through accessibility, in the background"
   homepage "https://github.com/tfoutrein/macpilot-releases"
-  url "https://github.com/tfoutrein/macpilot-releases/releases/download/v1.1.1/macpilot-1.1.1-universal.tar.gz"
-  sha256 "fea897e25e27b6eb205dc118c7d3b4629fd47d478b3cfcab9f650dedb500bbc7"
+  url "https://github.com/tfoutrein/macpilot-releases/releases/download/v1.1.2/macpilot-1.1.2-universal.tar.gz"
+  sha256 "7d7259e7f37495c8887469ff903281af2defb8b1471f3ad6c0508bec701bc979"
   license :cannot_represent # macpilot binary license, see the releases repository
 
   depends_on macos: :sonoma
